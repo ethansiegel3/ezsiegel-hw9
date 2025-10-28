@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Page</title>
+</head>
+<body>
+  <h1>Survey</h1>
+  <p>Answer the questions below to help us learn more about you.</p>
+
+  <form action="preferences.html" method="get">
+    <fieldset>
+      <legend>Preferred Contact Method</legend>
+      <input type="radio" id="contact-email" name="contact-method" value="email" required>
+      <label for="contact-email">Email</label><br>
+      <input type="radio" id="contact-phone" name="contact-method" value="phone">
+      <label for="contact-phone">Phone</label><br>
+      <input type="radio" id="contact-mail" name="contact-method" value="mail">
+      <label for="contact-mail">Mail</label>
+    </fieldset>
+    <br>
+
+    <fieldset>
+      <legend>Topics of Interest (select all that apply)</legend>
+      <input type="checkbox" id="sports" name="interest" value="sports">
+      <label for="sports">Sports</label><br>
+      <input type="checkbox" id="tech" name="interest" value="tech">
+      <label for="tech">Technology</label><br>
+      <input type="checkbox" id="music" name="interest" value="music">
+      <label for="music">Music</label><br>
+      <input type="checkbox" id="travel" name="interest" value="travel">
+      <label for="travel">Travel</label>
+    </fieldset>
+    <br>
+
+    <p><a href="personal-info.html">← Back</a> | <button type="submit">Next →</button></p>
+  </form>
+</body>
+</html>

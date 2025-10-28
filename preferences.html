@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preferences and Feedback</title>
+</head>
+<body>
+  <h1>Preferences and Feedback</h1>
+  <p>Tell us about your experience and select your preferences below.</p>
+
+  <form action="confirmation.html" method="get">
+    <label for="color">Favorite Color:</label><br>
+    <select id="color" name="color">
+      <option value="">--Select--</option>
+      <option value="red">Red</option>
+      <option value="blue">Blue</option>
+      <option value="green">Green</option>
+      <option value="yellow">Yellow</option>
+      <option value="purple">Purple</option>
+    </select>
+    <br><br>
+
+    <label for="feedback">Additional Feedback:</label><br>
+    <textarea id="feedback" name="feedback" rows="4" cols="40" placeholder="Your comments here..."></textarea><br><br>
+
+    <p><a href="survey.html">← Back</a> | <button type="submit">Next →</button></p>
+  </form>
+</body>
+</html>
